@@ -24,26 +24,59 @@ Welcome to my GitHub profile. I am a dedicated coder and continuous learner at *
     <th>Tech</th>
     <th>Description</th>
   </tr>
+
+ <tr>
+    <td><a href="https://github.com/GowdaVarun/PathLens">PathLens</a></td>
+    <td>Python, NetworkX, GeoPandas, OSMnx, Flask</td>
+    <td>Urban walkability optimization framework using graph analysis, accessibility scoring, and hybrid GA + MILP for optimal amenity placement.</td>
+  </tr>
+  
+  <tr style="background-color:#f6f8fa;">
+    <td><a href="https://github.com/GowdaVarun/IntelliCV">IntelliCV</a></td>
+    <td>Node.js, Express, MySQL, MongoDB, React, Gemini API</td>
+    <td>AI-powered resume intelligence platform that extracts data from documents, generates structured resume content, and exports ATS-friendly resumes as PDFs.</td>
+  </tr>
+  <tr style="background-color:#f6f8fa;">
+    <td><a href="https://github.com/GowdaVarun/H1B_Analysis">H-1B Visa Impact Analysis</a></td>
+    <td>Python, NLP, Transformers, Pandas</td>
+    <td>Multi-source economic and sentiment analysis system using VADER, TextBlob, and BERT to study H-1B policy impact on job markets and public sentiment.</td>
+  </tr>
+
+    
   <tr>
     <td><a href="https://github.com/GowdaVarun/NyayaSahaya">NyayaSahaya</a></td>
     <td>Python, React, FastAPI, LangChain</td>
     <td>AI-powered legal assistant with document summarization, RAG chatbot, and document generator.</td>
   </tr>
+
   <tr style="background-color:#f6f8fa;">
     <td><a href="https://github.com/GowdaVarun/Network_traffic_anomaly_detection">Network Traffic Anomaly Detection</a></td>
     <td>Python, Flask, Scikit-learn, React</td>
     <td>Real-time packet analysis and anomaly detection using unsupervised and supervised ML models.</td>
   </tr>
+
   <tr>
     <td><a href="https://github.com/GowdaVarun/Medi-Track">MediTrack</a></td>
     <td>React, MongoDB, Firebase</td>
     <td>Digital health-record management system with hybrid storage and secure access.</td>
   </tr>
+
+ <tr>
+    <td><a href="https://github.com/GowdaVarun/VoiceFrame">VoiceFrame</a></td>
+    <td>FastAPI, React Native, Gemini API, Stable Diffusion, MoviePy</td>
+    <td>AI video generation platform that converts text prompts into fully synchronized videos with generated visuals, voice, and dialogue.</td>
+  </tr>
+  
   <tr style="background-color:#f6f8fa;">
     <td><a href="https://github.com/GowdaVarun/Checkpoint_Driven_Task_Handler">Checkpoint Driven Task Handler</a></td>
     <td>Node.js, Express, C</td>
     <td>Fault-tolerant task execution system with checkpointing and recovery mechanisms.</td>
   </tr>
+
+ 
+
+
+
 </table>
 
 ---
