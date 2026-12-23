@@ -121,10 +121,6 @@ I enjoy taking ideas from a problem statement to a working project, and I’m al
 
 <img src="https://github-act-graph.rodriaum.com/graph?username=GowdaVarun&theme=tokyo-night&hide_border=true&area=true" width="95%" alt="GitHub contribution activity graph" />
 
-<br/><br/>
-
-<img src="https://gh-trophy.cdnsoft.net/?username=GowdaVarun&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" width="95%" alt="GitHub profile trophies" />
-
 </div>
 
 ## Contribution graph
