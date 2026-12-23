@@ -1,98 +1,155 @@
-# Hi there 👋 , I'm **Varun Gowda R**
+<div align="center">
 
-Welcome to my GitHub profile. I am a dedicated coder and continuous learner at **RV College of Engineering**. My work focuses on developing practical projects in **web development, artificial intelligence, machine learning, and innovative technology solutions**. I aim to solve complex problems and collaborate with others to deliver meaningful results.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:06B6D4&height=220&section=header&text=Varun%20Gowda%20R&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Building%20useful%20things%20with%20code&descAlignY=58&animation=fadeIn" width="100%" alt="Banner introducing Varun Gowda R" />
+
+<a href="https://readme-typing-svg.demolab.com">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Web+Development;AI+%26+Machine+Learning;Data+Analysis;Embedded+Systems;Learning+by+building+projects" alt="Animated text showing Varun's interests" />
+</a>
+
+<br/><br/>
+
+<a href="https://github.com/GowdaVarun">
+  <img src="https://img.shields.io/badge/GitHub-GowdaVarun-181717?style=for-the-badge&logo=github" alt="GitHub profile" />
+</a>
+<a href="https://www.linkedin.com/in/gowdavarun/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn profile" />
+</a>
+<a href="mailto:varungowdar2004@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Varun" />
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=GowdaVarun&style=for-the-badge&color=312E81&label=PROFILE+VIEWS" alt="Profile view counter" />
+
+</div>
 
 ---
-## My Skills
 
-| **Programming Languages** | **Web Technologies** | **Backend & Database** |
-|---------------------------|----------------------|------------------------|
-| ![Java](https://img.shields.io/badge/Java-F7DF1E?style=flat-square&logo=java&logoColor=white) ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwind-css&logoColor=white) | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) |
+## About me
 
-| **Developer Tools** | **Embedded Systems** | **Competitive Programming** |
-|---------------------|----------------------|-----------------------------|
-| ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VScode-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white) ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ-000000?style=flat-square&logo=intellij-idea&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=white) | ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white) ![ESP32](https://img.shields.io/badge/ESP32-323232?style=flat-square&logo=espressif&logoColor=white) | ![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black) |
+I’m a student at **RV College of Engineering** interested in building practical software across **web development, AI and machine learning, data analysis, and embedded systems**.
 
+I enjoy taking ideas from a problem statement to a working project, and I’m always learning new tools along the way.
 
----
+## Skills
 
-## Projects
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,c,cpp,python,html,css,react,vite,tailwind,nodejs,express,mongodb,git,github,vscode,idea,arduino&perline=9" alt="Icons for programming languages, web technologies, tools, and embedded systems" />
+</p>
+
+<details>
+  <summary><b>Skills by category</b></summary>
+  <br/>
+
+  **Languages:** Java · C · C++ · Python  
+  **Web:** HTML · CSS · React · Vite · Tailwind CSS  
+  **Backend and databases:** Node.js · Express.js · MongoDB  
+  **Tools and platforms:** Git · GitHub · VS Code · IntelliJ IDEA · Vercel · Render  
+  **Embedded:** Arduino · ESP32
+</details>
+
+## Featured projects
 
 <table>
   <tr>
-    <th>Project</th>
-    <th>Tech</th>
-    <th>Description</th>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/GowdaVarun/PathLens">PathLens</a></h3>
+      <p>Urban walkability analysis and amenity placement using graph analysis, accessibility scoring, and optimization.</p>
+      <p><sub>Python · NetworkX · GeoPandas · OSMnx · Flask</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/GowdaVarun/IntelliCV">IntelliCV</a></h3>
+      <p>An AI resume platform that extracts document data, generates structured resume content, and exports ATS-friendly PDFs.</p>
+      <p><sub>Node.js · Express · MySQL · MongoDB · React · Gemini API</sub></p>
+    </td>
   </tr>
-
- <tr>
-    <td><a href="https://github.com/GowdaVarun/PathLens">PathLens</a></td>
-    <td>Python, NetworkX, GeoPandas, OSMnx, Flask</td>
-    <td>Urban walkability optimization framework using graph analysis, accessibility scoring, and hybrid GA + MILP for optimal amenity placement.</td>
-  </tr>
-  
-  <tr style="background-color:#f6f8fa;">
-    <td><a href="https://github.com/GowdaVarun/IntelliCV">IntelliCV</a></td>
-    <td>Node.js, Express, MySQL, MongoDB, React, Gemini API</td>
-    <td>AI-powered resume intelligence platform that extracts data from documents, generates structured resume content, and exports ATS-friendly resumes as PDFs.</td>
-  </tr>
-  <tr style="background-color:#f6f8fa;">
-    <td><a href="https://github.com/GowdaVarun/H1B_Analysis">H-1B Visa Impact Analysis</a></td>
-    <td>Python, NLP, Transformers, Pandas</td>
-    <td>Multi-source economic and sentiment analysis system using VADER, TextBlob, and BERT to study H-1B policy impact on job markets and public sentiment.</td>
-  </tr>
-
-    
   <tr>
-    <td><a href="https://github.com/GowdaVarun/NyayaSahaya">NyayaSahaya</a></td>
-    <td>Python, React, FastAPI, LangChain</td>
-    <td>AI-powered legal assistant with document summarization, RAG chatbot, and document generator.</td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/GowdaVarun/NyayaSahaya">NyayaSahaya</a></h3>
+      <p>An AI legal assistant with document summarization, a RAG chatbot, and document generation.</p>
+      <p><sub>Python · React · FastAPI · LangChain</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/GowdaVarun/VoiceFrame">VoiceFrame</a></h3>
+      <p>A video generation platform that combines generated visuals, voice, and dialogue into synchronized video output.</p>
+      <p><sub>FastAPI · React Native · Gemini API · Stable Diffusion · MoviePy</sub></p>
+    </td>
   </tr>
-
-  <tr style="background-color:#f6f8fa;">
-    <td><a href="https://github.com/GowdaVarun/Network_traffic_anomaly_detection">Network Traffic Anomaly Detection</a></td>
-    <td>Python, Flask, Scikit-learn, React</td>
-    <td>Real-time packet analysis and anomaly detection using unsupervised and supervised ML models.</td>
-  </tr>
-
   <tr>
-    <td><a href="https://github.com/GowdaVarun/Medi-Track">MediTrack</a></td>
-    <td>React, MongoDB, Firebase</td>
-    <td>Digital health-record management system with hybrid storage and secure access.</td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/GowdaVarun/Network_traffic_anomaly_detection">Network Traffic Anomaly Detection</a></h3>
+      <p>Network packet analysis and anomaly detection using machine learning models.</p>
+      <p><sub>Python · Flask · Scikit-learn · React</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/GowdaVarun/H1B_Analysis">H-1B Visa Impact Analysis</a></h3>
+      <p>Economic and public sentiment analysis around H-1B policy using multiple NLP approaches.</p>
+      <p><sub>Python · Transformers · Pandas · VADER · TextBlob</sub></p>
+    </td>
   </tr>
-
- <tr>
-    <td><a href="https://github.com/GowdaVarun/VoiceFrame">VoiceFrame</a></td>
-    <td>FastAPI, React Native, Gemini API, Stable Diffusion, MoviePy</td>
-    <td>AI video generation platform that converts text prompts into fully synchronized videos with generated visuals, voice, and dialogue.</td>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/GowdaVarun/Medi-Track">MediTrack</a></h3>
+      <p>A digital health-record management project with hybrid storage and secure access.</p>
+      <p><sub>React · MongoDB · Firebase</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/GowdaVarun/Checkpoint_Driven_Task_Handler">Checkpoint Driven Task Handler</a></h3>
+      <p>A fault-tolerant task execution system designed around checkpointing and recovery mechanisms.</p>
+      <p><sub>Node.js · Express · C</sub></p>
+    </td>
   </tr>
-  
-  <tr style="background-color:#f6f8fa;">
-    <td><a href="https://github.com/GowdaVarun/Checkpoint_Driven_Task_Handler">Checkpoint Driven Task Handler</a></td>
-    <td>Node.js, Express, C</td>
-    <td>Fault-tolerant task execution system with checkpointing and recovery mechanisms.</td>
-  </tr>
-
- 
-
-
-
 </table>
 
----
+## GitHub activity
 
-## GitHub Stats
+<div align="center">
 
-![Varun's GitHub Stats](https://github-readme-stats.vercel.app/api?username=GowdaVarun&show_icons=true&theme=tokyonight)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=GowdaVarun&layout=compact&theme=tokyonight)
+<a href="https://github.com/GowdaVarun">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=GowdaVarun&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats for GowdaVarun" />
+</a>
+<a href="https://github.com/GowdaVarun">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GowdaVarun&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages for GowdaVarun" />
+</a>
 
----
+<br/><br/>
 
-## Contact
+<img src="https://streak-stats.demolab.com?user=GowdaVarun&theme=tokyonight&hide_border=true" alt="GitHub contribution streak for GowdaVarun" />
 
-- LinkedIn: https://www.linkedin.com/in/gowdavarun/  
-- Email: varungowdar2004@gmail.com
+<br/><br/>
 
----
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=GowdaVarun&theme=tokyo-night&hide_border=true&area=true" width="95%" alt="GitHub contribution activity graph" />
 
-Thank you for visiting my profile. I am open to collaboration and discussion on projects related to web development, machine learning, and embedded systems.
+<br/><br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=GowdaVarun&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" width="95%" alt="GitHub profile trophies" />
+
+</div>
+
+## Contribution graph
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GowdaVarun/GowdaVarun/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/GowdaVarun/GowdaVarun/output/github-contribution-grid-snake.svg" />
+    <img alt="Snake animation moving across the GitHub contribution graph" src="https://raw.githubusercontent.com/GowdaVarun/GowdaVarun/output/github-contribution-grid-snake.svg" />
+  </picture>
+</div>
+
+## Connect
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/gowdavarun/">
+    <img src="https://img.shields.io/badge/LinkedIn-Gowda%20Varun-0A66C2?style=for-the-badge&logo=linkedin" alt="Connect on LinkedIn" />
+  </a>
+  <a href="mailto:varungowdar2004@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an email" />
+  </a>
+</p>
+
+<div align="center">
+  <sub>Thanks for visiting — keep building cool things.</sub>
+  <br/><br/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:312E81,100:0F172A&height=110&section=footer" width="100%" alt="" />
+</div>
